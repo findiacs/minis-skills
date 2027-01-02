@@ -1,0 +1,4 @@
+interface:
+  display_name: "NotebookLM Visuals"
+  short_description: "Controlled Findiacs visuals via NotebookLM Studio"
+  default_prompt: "$notebooklm-visuals"
